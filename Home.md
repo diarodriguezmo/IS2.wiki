@@ -25,3 +25,7 @@ Utilización del software git en una máquina virtual de Amazon
 Clase 7:
 
 BPMN, sus tipos, y su utilización para las tomas de decisiones que se producen fuera del flujo de trabajo.
+
+Clase 8:
+
+Instalación y configuración de Apache en el servidor de Amazon en el puerto 80.
