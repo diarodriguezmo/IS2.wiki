@@ -20,4 +20,8 @@ Atributos de calidad (confiabilidad, protabilidad, eficiencia, etc.) y calidad d
 
 Clase 6:
 
-Utilización del software git en una máquina virtual de 
+Utilización del software git en una máquina virtual de Amazon
+
+Clase 7:
+
+BPMN, sus tipos, y su utilización para las tomas de decisiones que se producen fuera del flujo de trabajo.
