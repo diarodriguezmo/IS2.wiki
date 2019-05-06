@@ -29,3 +29,7 @@ BPMN, sus tipos, y su utilización para las tomas de decisiones que se producen 
 Clase 8:
 
 Instalación y configuración de Apache en el servidor de Amazon en el puerto 80.
+
+Clase 9:
+
+REST: interfaz uniforme, sin estados, cliente servidor, cacheable, layered system, 
