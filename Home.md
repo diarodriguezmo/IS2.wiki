@@ -32,4 +32,8 @@ Instalación y configuración de Apache en el servidor de Amazon en el puerto 80
 
 Clase 9:
 
-REST: interfaz uniforme, sin estados, cliente servidor, cacheable, layered system, 
+REST: interfaz uniforme, sin estados, cliente servidor, cacheable, layered system, etc.
+
+Clase 10:
+
+Cultura organizacional, qué principios o valores tiene la empresa.
