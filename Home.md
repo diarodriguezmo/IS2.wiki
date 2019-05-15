@@ -37,3 +37,7 @@ REST: interfaz uniforme, sin estados, cliente servidor, cacheable, layered syste
 Clase 10:
 
 Cultura organizacional, qué principios o valores tiene la empresa.
+
+Clase 11:
+
+Uso de docker en la máquina de Amazon
